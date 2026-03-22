@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="Encoding">
+    <file url="file://$PROJECT_DIR$/contracts/notification-contract/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/contracts/notification-contract/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/contracts/otp-contract/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/contracts/otp-contract/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/contracts/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/contracts/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/infrastructure/mail-infrastructure/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/infrastructure/mail-infrastructure/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/infrastructure/redis-infrastructure/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/infrastructure/redis-infrastructure/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/infrastructure/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/infrastructure/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/platform/authx-common/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/platform/authx-common/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/platform/authx-security-starter/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/platform/authx-security-starter/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/platform/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/platform/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/services/src/main/resources" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/java" charset="UTF-8" />
+    <file url="file://$PROJECT_DIR$/src/main/resources" charset="UTF-8" />
+  </component>
+</project>
